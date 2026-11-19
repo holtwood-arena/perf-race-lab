@@ -40,5 +40,5 @@
 ## 相关仓库
 
 - 赛事工作区：赛期私有，赛后按规则公开；公开入口见 [holtwood-arena](https://github.com/holtwood-arena)
-- 通用仓库导航：[holtwood/repos-db](https://github.com/holtwood/repos-db)
+- 通用仓库导航：[holtwood/repo-registry](https://github.com/holtwood/repo-registry)
 - 本仓只放练习与研究，不是任何比赛的提交格式
