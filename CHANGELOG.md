@@ -2,6 +2,11 @@
 
 本文件遵循 [Keep a Changelog](https://keepachangelog.com/) 格式。
 
+## 2026-11-19
+
+- 仓库由 `holtwood-arena/race` 更名为 `holtwood-arena/perf-race-lab`，README 与 AGENTS
+  标题同步；题目目录、成绩台账与测量口径未变。
+
 ## 2026-11-03
 
 - 初始化：题库目录（speed-demon / 1brc / ppc / dimacs-sp / ahc）、README 成绩台账、

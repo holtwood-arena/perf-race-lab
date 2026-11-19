@@ -1,4 +1,4 @@
-# AGENTS.md — race 工作约定
+# AGENTS.md — perf-race-lab 工作约定
 
 本仓是性能工程竞赛练习 monorepo。维护者与读者先读本文件与 README.md。
 

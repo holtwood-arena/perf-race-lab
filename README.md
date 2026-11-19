@@ -1,4 +1,4 @@
-# race — 性能工程竞赛实验室
+# perf-race-lab — 性能工程竞赛实验室
 
 > Part of [holtwood-arena](https://github.com/holtwood-arena) · 比赛与 benchmark 归档
 
